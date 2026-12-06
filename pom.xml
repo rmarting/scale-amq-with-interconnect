@@ -16,7 +16,7 @@
 	<parent>
 		<groupId>org.apache.qpid</groupId>
 		<artifactId>qpid-jms-parent</artifactId>
-		<version>0.31.0.redhat-2</version>
+		<version>0.61.0</version>
 	</parent>
 
 	<artifactId>amq7-qpid-jms-examples</artifactId>
